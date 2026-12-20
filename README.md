@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.22/LEECH-Preview22-Windows-x64-r2.zip">Скачать LEECH для Windows x64 · ZIP, 58 МБ</a></strong><br>
-  Preview.22 r2 · Windows 10 и 11 · <a href="https://github.com/magy13323-collab/LEECH/releases/tag/v0.0.1-preview.22">Описание выпуска</a> · <a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.22/LEECH-Preview22-Windows-x64-r2.zip.sha256">SHA-256</a>
+  <strong><a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.23/LEECH-Preview23-Windows-x64.zip">Скачать LEECH для Windows x64 · ZIP, 58 МБ</a></strong><br>
+  Preview.23 · Windows 10 и 11 · <a href="https://github.com/magy13323-collab/LEECH/releases/tag/v0.0.1-preview.23">Описание выпуска</a> · <a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.23/LEECH-Preview23-Windows-x64.zip.sha256">SHA-256</a>
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@
 <details>
 <summary><strong>Сколько стоит перевод?</strong></summary>
 
-LEECH и встроенный словарь бесплатны. Контекстный перевод оплачивается с твоего баланса RouterAI. Ориентир для Preview.22 — от 15 до 57 ₽ за 1 000 переводов в зависимости от модели. [Сравнить модели](docs/guide.md#выбор-модели)
+LEECH и встроенный словарь бесплатны. Контекстный перевод оплачивается с твоего баланса RouterAI. Ориентир по данным Preview.22 — от 15 до 57 ₽ за 1 000 переводов в зависимости от модели. [Сравнить модели](docs/guide.md#выбор-модели)
 
 </details>
 
