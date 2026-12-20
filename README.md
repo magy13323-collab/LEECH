@@ -25,12 +25,22 @@
 
 ## От реплики до карточки
 
-> Watch for the **strangers** near the old bridge.<br>
-> Следи за **незнакомцами** у старого моста.
+![LEECH в Red Dead Redemption 2. Слово irritate выделено в субтитрах, в карточке видны перевод «раздражать», транскрипция и пояснение.](assets/screenshots/rdr2-subtitles.png)
 
-Выбери **strangers**. Встроенный словарь покажет значение *stranger* — «незнакомец». С [RouterAI](docs/guide.md#перевод-всей-реплики) получишь перевод всей реплики. По умолчанию LEECH сохранит облачный перевод вместе с оригиналом.
+В этой сцене из **Red Dead Redemption 2** игрок выбрал *irritate*. LEECH показал перевод фразы и выделил «раздражать». Для перевода в контексте нужен [RouterAI](docs/guide.md#перевод-всей-реплики). По умолчанию слово и реплика сохраняются в личном словаре.
+
+| Подсказка в игре | Описание задания на карте |
+| :---: | :---: |
+| [![Перевод подсказки Keep your distance](assets/screenshots/rdr2-hint.png)](assets/screenshots/rdr2-hint.png) | [![Перевод задания Sadie needs to speak to you](assets/screenshots/rdr2-mission.png)](assets/screenshots/rdr2-mission.png) |
 
 После игры открой **Слова → Повторить**. Вспомни перевод, открой ответ и оцени, насколько легко он дался. Сложные слова можно пройти ещё раз.
+
+<details>
+<summary><strong>Посмотреть карточку повторения</strong></summary>
+
+![Повторение слова cousin с репликой из игры, переводом и тремя вариантами оценки](assets/screenshots/review.png)
+
+</details>
 
 ## Попробуй без ключа
 
