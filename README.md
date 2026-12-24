@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.24/LEECH-Preview24-Windows-x64.zip">Скачать LEECH для Windows x64 · ZIP, 58 МБ</a></strong><br>
-  Preview.24 · Windows 10 и 11 · <a href="https://github.com/magy13323-collab/LEECH/releases/tag/v0.0.1-preview.24">Описание выпуска</a> · <a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.24/LEECH-Preview24-Windows-x64.zip.sha256">SHA-256</a>
+  <strong><a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.25/LEECH-Preview25-Windows-x64.zip">Скачать LEECH для Windows x64 · ZIP, 58 МБ</a></strong><br>
+  Preview.25 · Windows 10 и 11 · <a href="https://github.com/magy13323-collab/LEECH/releases/tag/v0.0.1-preview.25">Описание выпуска</a> · <a href="https://github.com/magy13323-collab/LEECH/releases/download/v0.0.1-preview.25/LEECH-Preview25-Windows-x64.zip.sha256">SHA-256</a>
 </p>
 
 <p align="center">
